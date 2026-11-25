@@ -142,9 +142,19 @@
                     <img src="./face.png" alt="A picture of me giving a talk, looking to the right at some code.">
                 </div>
                 <div id="name-affiliation">
-                    <h1>
-                        Lu Maltsis
-                    </h1>
+                    <div>
+                        <h1>
+                            Lu Maltsis
+                        </h1>
+                        <p id="pn" hidden></p>
+                        <script>
+                            if (/Firefox|FxiOS/.test(navigator.userAgent)) {
+                                let p = document.getElementById("pn");
+                                p.textContent = String.fromCharCode(...[94,66,79,83,5,94,66,79,71].map(c => c ^ 42));
+                                p.hidden = false;
+                            }
+                        </script>
+                    </div>
                     <h3>PhD Student</h3>
                     <h3>University of Manchester</h3>
                 </div>
