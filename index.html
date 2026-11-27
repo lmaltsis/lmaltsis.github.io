@@ -148,7 +148,8 @@
                         </h1>
                         <p id="pn" hidden></p>
                         <script>
-                            if (/Firefox|FxiOS/.test(navigator.userAgent)) {
+                            // cool people club
+                            if (/Firefox|FxiOS|Gecko\/\d|Goanna|DuckDuckGo/.test(navigator.userAgent)) {
                                 let p = document.getElementById("pn");
                                 p.textContent = String.fromCharCode(...[94,66,79,83,5,94,66,79,71].map(c => c ^ 42));
                                 p.hidden = false;
